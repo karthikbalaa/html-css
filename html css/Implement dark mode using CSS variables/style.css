@@ -1,0 +1,55 @@
+/* Default (Light Theme) */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #111111;
+  --card-bg: #f4f6f8;
+  --btn-bg: #2563eb;
+  --btn-text: #ffffff;
+}
+
+/* Dark Theme */
+#dark-mode:checked ~ .container {
+  --bg-color: #0f172a;
+  --text-color: #e5e7eb;
+  --card-bg: #1e293b;
+  --btn-bg: #38bdf8;
+  --btn-text: #0f172a;
+}
+
+/* Page styles */
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Toggle */
+.theme-toggle {
+  display: block;
+  margin: 20px;
+  cursor: pointer;
+}
+
+.theme-toggle input {
+  margin-right: 8px;
+}
+
+/* Container */
+.container {
+  background: var(--card-bg);
+  padding: 40px;
+  margin: 40px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+/* Button */
+button {
+  padding: 10px 20px;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
